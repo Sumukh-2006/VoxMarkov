@@ -14,6 +14,10 @@
 
 </div>
 
+## Watch it in under a minute
+
+VIDEO_URL
+
 ## What it does
 
 VoxMarkov turns written text into spoken audio using classical statistics instead of deep learning. Every step can be inspected and explained, which makes it a good way to see how speech synthesis really works.
