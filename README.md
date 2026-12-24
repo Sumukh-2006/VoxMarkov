@@ -16,7 +16,7 @@
 
 ## Watch it in under a minute
 
-VIDEO_URL
+https://github.com/user-attachments/assets/c25a3697-9279-4717-ba48-b65de0646f4c
 
 ## What it does
 
